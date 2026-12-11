@@ -2,7 +2,6 @@
 
 Terminal intelijen pasar institusional *real-time*, riset kuantitatif *zero-lookahead*, dan simulasi eksekusi *paper-trading* berpagar risiko untuk **11 Instrumen Utama (`BTC`, `ETH`, `SOL`, `HYPE`, `BNB`, `LINK`, `XRP`, `DOGE`, `AVAX`, `SUI`, serta `PAXG` / `XAU` Gold)** — menggabungkan **15 Modul Intelijen Mikrostruktur & Derivat (`src/terminal/`)**, **9 Agen Spesialis Otonom (`AGT-01`..`AGT-09`)**, **Independent Pre-Trade Risk Firewall (`LIVE` Hard-Locked OFF)**, **V23 Adaptive Shield & BEP-Gated 6x Pyramid** (`$250 → $8,437`, `+3,274.8%` BTC 2026 · Sharpe `4.49` · Max DD `29.2%`), serta **Bloomberg-Grade Dark Terminal UI (`/app` & `/terminal`)**.
 
-> ### 🤖 Arahan Wajib untuk AI Agent (Baca Ini Terlebih Dahulu!)
 > Jika kamu adalah AI Agent yang membuka repository ini di sesi/chat baru (termasuk jika akses ke URL/commit diff GitHub terbatas), **cukup baca dokumen mandiri di repo ini sesuai urutan berikut** untuk memahami 100% arsitektur, rumus, endpoint, dan aturan keamanan proyek:
 > 1. **[docs/SYSTEM_OVERVIEW_FOR_AI_AGENTS.md](docs/SYSTEM_OVERVIEW_FOR_AI_AGENTS.md)** — **Master System Snapshot** (arsitektur lengkap Terminal v2.3, 15 modul `/api/v1/terminal/*`, V23/V22 quant engine, 9 agen, dan perintah verifikasi).
 > 2. **[docs/MERIDIX_IMPLEMENTATION_PLAN.md](docs/MERIDIX_IMPLEMENTATION_PLAN.md)** — Arsitektur & blueprint implementasi 15 sistem intelijen MERIDIX Institutional Terminal.
@@ -64,7 +63,7 @@ Hasil uji backtest 100% pure real data BTC/USDT (`106.509` candle `5m`, **0 gap*
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | `V22 Raw 4 Slots` | 134 | 88.8% | `$8,066.00` | `+3,126.4%` | 5.02 | 3.61 | `33.5%` | `$6,551.00` (PF 4.79) |
 | `V22 Raw 6 Slots` | 140 | 89.3% | `$13,977.00` | `+5,490.8%` | 5.41 | 3.14 | `33.5%` | `$11,094.00` (PF 5.21) |
-| **`V23 BEP-Gated 6x (max_unbep=2)`** ⭐ | **99** | **81.8%** | **`$8,437.00`** | **`+3,274.8%`** | **4.53** | **4.49** | **`29.2%`** | **`$7,213.00` (PF 4.23)** |
+| **`V23 BEP-Gated 6x (max_unbep=2)`**  | **99** | **81.8%** | **`$8,437.00`** | **`+3,274.8%`** | **4.53** | **4.49** | **`29.2%`** | **`$7,213.00` (PF 4.23)** |
 
 ---
 
